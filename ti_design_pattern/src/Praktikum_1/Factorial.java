@@ -10,4 +10,4 @@ public class Factorial {
         System.out.println("Faktorial dari " + n + " adalah " + hasil);
     }
 }
-}
+
